@@ -10,9 +10,9 @@ In this course we will be focusing on mobile test automation with Cify Framework
 After this small course you will know about mobile test automation using Appium, web automation using Selenium, how to use Cucumber and remote device farms.
 
 ## Computer requirements
-•	Java installed
-•	IDEA installed
-•	Google Chrome (or Firefox) installed
+* Java installed
+* IDEA installed
+* Google Chrome (or Firefox) installed
 
 ## Submitting home tasks
 In this course we will have 3 hometasks for test automation. Here you can find everything you need for those tasks. Hometasks will be given in lectures. If you need more information then use chat room or contact Marko Konsa (marko.konsa@fob-solutions.com)
