@@ -17,10 +17,6 @@ After this small course you will know about mobile test automation using Appium,
 ## Submitting home tasks
 In this course we will have 3 hometasks for test automation. Here you can find everything you need for those tasks. Hometasks will be given in lectures. If you need more information then use chat room or contact Marko Konsa (marko.konsa@fob-solutions.com)
 
-## Creating account to GitHub
-
-## Creating account to SauceLabs for Open-Source project
-
 ## Useful links
 
 GitHub: [GitHub](https://github.com)
