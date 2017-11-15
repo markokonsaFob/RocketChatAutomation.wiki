@@ -7,8 +7,8 @@
 1. Switch back to master branch
 1. Execute git pull command to get latest code from master
 
-## Assignment 2
-1. Create branch "assignment-nr-2"
+## Assignment 2 (Deadline 05.12.2017)
+1. Create branch called "assignment-nr-2"
 1. Implement 3 cucumber scenarios (from assignment 1) for iOS & Android
-1. Create pull-request to master
-1. Add markokonsaFob as a reviewer
+1. Create pull-request to master for this developement
+1. Assign markokonsaFob as a reviewer
