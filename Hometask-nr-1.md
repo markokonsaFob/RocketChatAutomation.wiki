@@ -1,1 +1,25 @@
 # Hometask nr 1
+
+## Preparations for hometasks
+
+### Forking repository
+Got to GitHub [page](https://github.com/markokonsaFob/RocketChatAutomation) and fork this repository. You can find more information about forking from [HERE](https://help.github.com/articles/fork-a-repo/).
+
+### Clean build to make sure that everything is working correctly
+Just to make sure that everything is in order run gradle clean build task
+
+On Mac OS X
+
+    ./gradlew clean build
+   
+On Windows
+
+    gradlew clean build
+
+More information how to use this project in project README.
+
+## Assignment
+1. Create branch called "assignment-nr-1"
+1. Implement 3 Cucumber scenarios (without implementation) of you own choice with given Rocker Chat application
+1. Create pull-request to master for those scenarios
+1. Assing markokonsaFob as a reviewer
