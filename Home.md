@@ -24,8 +24,14 @@ In this course we will have 3 hometasks for test automation. Here you can find e
 ## Useful links
 
 GitHub: [GitHub](https://github.com)
+
 Chatroom: [Chat](https://gitter.im/ttu-automation-course/automation)
+
 SauceLabs: [SauceLabs](https://saucelabs.com/)
+
 IntelliJ IDEA: [IDEA](https://www.jetbrains.com/idea/)
+
 Appium: [Appium](http://appium.io/)
+
 Applications: ...
+
