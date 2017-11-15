@@ -18,7 +18,7 @@ On Windows
 
 More information how to use this project in project README.
 
-## Assignment
+## Assignment (Deadline 28.11.2017)
 1. Create branch called "assignment-nr-1"
 1. Implement 3 Cucumber scenarios (without implementation) of you own choice with given Rocker Chat application
 1. Create pull-request to master for those scenarios
