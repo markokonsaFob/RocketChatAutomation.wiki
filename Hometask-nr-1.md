@@ -1,6 +1,6 @@
 # Hometask nr 1
 
-## Preparations for hometasks
+## Preparations for hometask 1
 
 ### Forking repository
 Got to GitHub [page](https://github.com/markokonsaFob/RocketChatAutomation) and fork this repository. You can find more information about forking from [HERE](https://help.github.com/articles/fork-a-repo/).
