@@ -5,6 +5,8 @@
 ### Forking repository
 Got to GitHub [page](https://github.com/markokonsaFob/RocketChatAutomation) and fork this repository. You can find more information about forking from [HERE](https://help.github.com/articles/fork-a-repo/).
 
+**Clone your forked repository and do assignments there!**
+
 ### Clean build to make sure that everything is working correctly
 Just to make sure that everything is in order run gradle clean build task
 
