@@ -15,7 +15,7 @@ After this small course you will know about mobile test automation using Appium,
 * Google Chrome (or Firefox) installed
 
 ## Submitting home tasks
-In this course we will have 3 hometasks for test automation. Here you can find everything you need for those tasks. Hometasks will be given in lectures. If you need more information then use chat room or contact Marko Konsa (marko.konsa@fob-solutions.com)
+In this course we will have 3 hometasks for test automation. Here you can find everything you need for those tasks. Hometasks can be seen in pages that you can find from the sidebar. If you need more information then use chat room or contact Marko Konsa (marko.konsa@fob-solutions.com)
 
 ## Useful links
 
