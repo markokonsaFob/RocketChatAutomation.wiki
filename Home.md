@@ -29,5 +29,3 @@ IntelliJ IDEA: [IDEA](https://www.jetbrains.com/idea/)
 
 Appium: [Appium](http://appium.io/)
 
-Applications: ...
-
