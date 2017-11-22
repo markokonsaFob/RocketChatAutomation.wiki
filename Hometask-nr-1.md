@@ -23,5 +23,6 @@ More information how to use this project in project README.
 ## Assignment (Deadline 28.11.2017)
 1. Create branch called "assignment-nr-1"
 1. Implement 3 Cucumber scenarios (without implementation) of you own choice with given Rocker Chat application
+1. Add markokonsaFob (marko.konsa@fob-solutions.com) as a collaborator to your repository
 1. Create pull-request to master for those scenarios
 1. Assing markokonsaFob as a reviewer
