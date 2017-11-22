@@ -9,6 +9,6 @@
 
 ## Assignment 2 (Deadline 05.12.2017)
 1. Create branch called "assignment-nr-2"
-1. Implement 3 cucumber scenarios (from assignment 1) for iOS, Android, Browser
-1. Create pull-request to master for this developement
+1. Implement 3 cucumber scenarios (from assignment 1) (at least one scenario for mobile device)
+1. Create pull-request to master for this development
 1. Assign markokonsaFob as a reviewer
